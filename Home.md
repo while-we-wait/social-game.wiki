@@ -19,4 +19,3 @@ Use case:
 Libraries: 
 - Reactive Kafka: https://github.com/softwaremill/reactive-kafka
 - Phantom: https://github.com/websudos/phantom
-- 
