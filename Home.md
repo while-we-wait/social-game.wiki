@@ -12,9 +12,9 @@ Communicate with REST interface:
 - Play for Websocket 
 
 Use case: 
-1) user create main account 
-2) give credentials to access twitter feed, google+ messages, medium, github, etc. 
-3) users are notified (think how) for its achievements 
+1. user create main account 
+2. give credentials to access twitter feed, google+ messages, medium, github, etc. 
+3. users are notified (think how) for its achievements 
 
 Libraries: 
 - Reactive Kafka: https://github.com/softwaremill/reactive-kafka
